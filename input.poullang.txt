@@ -1,0 +1,10 @@
+a,b:!:
+d,c:%:
+a	as a:
+b	as a:
+
+if a > b then [a as 5: b as 13: c as d] else a as b:
+
+for a as 0 to 12 do read(b): while a < 100 do
+write(c,d): a as a + 10:
+end@
